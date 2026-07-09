@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lists, Divs, and Spans</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            padding: 40px;
+        }
+
+        /* Divs are treated as structural content blocks */
+        .card-container {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Spans are used to touch up specific words inline */
+        .highlight-alert {
+            background-color: #fef08a;
+            color: #854d0e;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card-container">
+        <h2>Shopping List (Unordered / Bulleted)</h2>
+        <p>This box uses an <span class="highlight-alert">unordered</span> layout structure.</p>
+        <ul>
+            <li>Fresh organic milk</li>
+            <li>Whole wheat bread</li>
+            <li>Dark roast coffee beans</li>
+        </ul>
+    </div>
+
+    <div class="card-container">
+        <h2>Cooking Steps (Ordered / Numbered)</h2>
+        <p>This box displays lists in a strict, chronological <span class="highlight-alert">ordered</span> sequence.</p>
+        <ol>
+            <li>Preheat the oven to 350 degrees</li>
+            <li>Mix all dry ingredients together in a bowl</li>
+            <li>Bake the mixture uniformly for 25 minutes</li>
+        </ol>
+    </div>
+
+</body>
+
+</html>
